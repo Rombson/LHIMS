@@ -1,0 +1,17 @@
+{
+  "name": "lihms-backend",
+  "version": "1.0.0",
+  "description": "Backend for LIHMS",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rombson/LHIMS.git"
+  },
+  "author": "Rombson",
+  "license": "ISC"
+}
